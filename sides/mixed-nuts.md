@@ -2,9 +2,9 @@
 
 ## Ingredients
 
-- Cashew
-- Hazelnut      
-
+- Cashews
+- Hazelnuts      
+- Walnuts
 
 ## Instructions
 
